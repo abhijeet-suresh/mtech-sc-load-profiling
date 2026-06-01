@@ -1,0 +1,12 @@
+Scientific First Review 
+
+20 Mins
+
+15 min Presentation
+
+5 min Viva 
+
+1.Problem statement wrt lit review - 2-3 slides
+2.Theoretical Framework - Why & How - With math support
+3.Initial results -Repro of some fig from ref paper 
+4.Future plan

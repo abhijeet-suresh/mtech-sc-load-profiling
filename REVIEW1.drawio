@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.5.2">
+  <diagram name="Page-1" id="alrv5vCJ6RH4wKhqHMhh">
+    <mxGraphModel dx="883" dy="513" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="IDvD6iJrwClSS02C7967-4" edge="1" parent="1" source="IDvD6iJrwClSS02C7967-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IDvD6iJrwClSS02C7967-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IDvD6iJrwClSS02C7967-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;b&gt;Raw Load Data&lt;/b&gt;&lt;div&gt;High-Dim&amp;nbsp;&lt;br&gt;time-series&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="IDvD6iJrwClSS02C7967-6" edge="1" parent="1" source="IDvD6iJrwClSS02C7967-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IDvD6iJrwClSS02C7967-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IDvD6iJrwClSS02C7967-3" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="&lt;b&gt;Data Preprocessing&lt;/b&gt;&lt;div&gt;cleaning -&amp;gt; normalization&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="290" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="IDvD6iJrwClSS02C7967-8" edge="1" parent="1" source="IDvD6iJrwClSS02C7967-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IDvD6iJrwClSS02C7967-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IDvD6iJrwClSS02C7967-5" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="&lt;b&gt;VAE Pretraining&lt;/b&gt;&lt;div&gt;Minimize Recon.loss&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="130" x="510" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="IDvD6iJrwClSS02C7967-10" edge="1" parent="1" source="IDvD6iJrwClSS02C7967-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IDvD6iJrwClSS02C7967-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IDvD6iJrwClSS02C7967-7" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="&lt;b&gt;K-medoids Clustering&amp;nbsp;&lt;/b&gt;&lt;div&gt;in latent space&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="670" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="IDvD6iJrwClSS02C7967-12" edge="1" parent="1" source="IDvD6iJrwClSS02C7967-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IDvD6iJrwClSS02C7967-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IDvD6iJrwClSS02C7967-9" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="&lt;b&gt;Deep Clustering&amp;nbsp;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="690" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="IDvD6iJrwClSS02C7967-14" edge="1" parent="1" source="IDvD6iJrwClSS02C7967-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IDvD6iJrwClSS02C7967-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IDvD6iJrwClSS02C7967-11" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="&lt;b&gt;Optimal Cluster Assignment&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;div&gt;SI + Elbow Method&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="IDvD6iJrwClSS02C7967-18" edge="1" parent="1" source="IDvD6iJrwClSS02C7967-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IDvD6iJrwClSS02C7967-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IDvD6iJrwClSS02C7967-13" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="&lt;b&gt;Load Profile Construction&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Cluster-wise averaging&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="325" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="IDvD6iJrwClSS02C7967-17" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="&lt;b&gt;Final Evaluation&lt;br&gt;&lt;/b&gt;SI &amp;amp; Visual Interpretability" vertex="1">
+          <mxGeometry height="60" width="120" x="325" y="490" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

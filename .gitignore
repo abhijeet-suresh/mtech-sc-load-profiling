@@ -1,0 +1,18 @@
+# Jupyter auto-saves
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Excluded notebooks (tutorials / preprocessing scratch)
+taylor_series.ipynb
+SC_VAE_req.ipynb
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
